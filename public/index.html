@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Farmer Zero-Waste - Demo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <img src="/images/tomatoes.jpg" alt="Agriculture Hero" class="hero-img">
+      <div class="hero-text">
+        <h1>Farmer Zero-Waste</h1>
+        <p>Helping farmers share surplus produce and connect with buyers or charities to ensure <strong>zero wastage</strong>.</p>
+      </div>
+    </header>
+
+    <section id="add" class="card">
+      <h2>Share Your Surplus</h2>
+      <form id="addForm">
+        <input type="text" id="name" placeholder="Item name (e.g., Tomatoes)" required />
+        <input type="number" id="quantity" placeholder="Quantity" required />
+        <input type="text" id="unit" placeholder="Unit (kg, boxes)" value="kg" />
+        <input type="text" id="location" placeholder="Location" />
+        <input type="date" id="expiresAt" />
+        <input type="text" id="notes" placeholder="Notes (optional)" />
+        <input type="text" id="image" placeholder="Image filename (e.g., tomatoes.jpg)" />
+        <button type="submit">Share</button>
+      </form>
+    </section>
+
+    <section id="list">
+      <h2>Available Surplus</h2>
+      <div id="items" class="grid"></div>
+    </section>
+
+    <footer>
+      <small>Demo app — extend with real images, SMS/WhatsApp or NGO integration for real-world use.</small>
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
